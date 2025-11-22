@@ -23,14 +23,11 @@ export class AxbComponent {
 
   calcular(): void {
     if (this.formulario.invalid) return;
-
     this.op.chido(
       Number(this.formulario.get('a')!.value),
       Number(this.formulario.get('b')!.value)
     );
-
     this.resultado = this.op.multiplicar();
-
   }
 
 
